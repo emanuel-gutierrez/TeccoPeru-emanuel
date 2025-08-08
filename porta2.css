@@ -1,0 +1,157 @@
+/* Fondo oscuro general */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #121212;
+  color: #f0f0f0;
+}
+
+/* Cabecera */
+.cabeza {
+  background-color: #1c1c1c;
+  padding: 20px;
+  text-align: center;
+  border-bottom: 3px solid skyblue;
+}
+
+.cabeza h1 {
+  color: skyblue;
+  margin: 0;
+  font-size: 2.5rem;
+}
+
+/* Cuerpo principal */
+.cuerpo {
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.contenido {
+  background-color: #1e1e1e;
+  border: 2px solid skyblue;
+  border-radius: 10px;
+  display: flex;
+  max-width: 1000px;
+  width: 100%;
+  padding: 20px;
+  box-shadow: 0 0 20px #00bfff55;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.contenido img {
+  width: 300px;
+  height: auto;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.texto {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.texto h2 {
+  color: skyblue;
+  font-size: 1.8rem;
+  margin-top: 0;
+}
+
+.texto p {
+  margin-bottom: 16px;
+  text-align: justify;
+}
+
+.boton {
+  display: inline-block;
+  padding: 12px 24px;
+  background-color: transparent;
+  color: skyblue;
+  border: 2px solid skyblue;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.3s, color 0.3s;
+  margin-top: 10px;
+}
+
+.boton:hover {
+  background-color: skyblue;
+  color: #121212;
+}
+
+/* Sección final */
+.galeria-final {
+  padding: 60px 20px;
+  background-color: #1c1c1c;
+  text-align: center;
+  border-top: 3px solid skyblue;
+}
+
+.galeria-final h2 {
+  color: skyblue;
+  font-size: 2rem;
+  margin-bottom: 40px;
+}
+
+.imagenes-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.card {
+  background-color: #1e1e1e;
+  border: 2px solid skyblue;
+  border-radius: 10px;
+  padding: 15px;
+  width: 200px;
+  box-shadow: 0 0 15px #00bfff33;
+  transition: transform 0.3s;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.card p {
+  margin-top: 10px;
+  color: #f0f0f0;
+  font-weight: bold;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .contenido {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .contenido img {
+    width: 90%;
+  }
+
+  .texto {
+    text-align: center;
+    align-items: center;
+  }
+
+  .texto p {
+    text-align: center;
+  }
+
+  .imagenes-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+}

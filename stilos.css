@@ -1,0 +1,288 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f4f9;
+    color: #333;
+}
+
+/* Contenedor principal */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Estilo del menú */   
+.Menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+    background-color: #333;
+    color: white;
+    position: relative;
+}
+
+.Menu .logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+}
+
+.Menu label {
+    display: none;
+}
+
+.Menu .navbar {
+    display: flex;
+}
+
+.Menu .navbar ul {
+    display: flex;
+    list-style: none;
+}
+
+.Menu .navbar ul li {
+    margin: 0 15px;
+}
+
+.Menu .navbar ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+
+.Menu .navbar ul li a:hover {
+    color: #ff6347;
+}
+
+/* Header */
+.Header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px 0;
+    background: black;
+    color: white;
+}
+
+.Header-content .content h1 {
+    font-size: 3rem;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.Header-content .content p {
+    font-size: 1.2rem;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.Header-content .content .btn-1 {
+    padding: 10px 20px;
+    background-color: white;
+    color: #333;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.Header-content .content .btn-1:hover {
+    background-color: #ff6347;
+    color: white;
+}
+
+.Header-content img {
+    max-width: 500px;
+    width: 100%;
+}
+
+/* Sección Servicios */
+.Servicios {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.Servicios .Servicios {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    padding: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.Servicios .Servicios:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.Servicios .Servicios img {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 20px;
+}
+
+.Servicios .Servicios h3 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.Servicios .Servicios p {
+    font-size: 1rem;
+    color: #666;
+}
+
+/* Sección Portafolio */
+.Portafolios {
+    margin-top: 60px;
+    text-align: center;
+}
+
+.Portafolios h2 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.Portafolio {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+.Portafolio img {
+    max-width: 45%;
+    border-radius: 8px;
+}
+
+.Portafolio .Portafolio-1, .Portafolio-2 {
+    max-width: 45%;
+    background-color: #fff;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+.Portafolio .Portafolio-1 h3, .Portafolio-2 h3 {
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+}
+
+.Portafolio .Portafolio-1 p, .Portafolio-2 p {
+    font-size: 1rem;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.Portafolio .btn-2 {
+    padding: 10px 20px;
+    background-color: #ff6347;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.Portafolio .btn-2:hover {
+    background-color: #e5533b;
+}
+
+/* Footer */
+footer {
+    background-color: #333;
+    color: white;
+    padding: 40px 0;
+}
+
+footer .container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+footer .info {
+    flex: 1;
+}
+
+footer .info-content {
+    display: flex;
+    flex-direction: column;
+}
+
+footer .info h2 {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+}
+
+footer .price {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #ff6347;
+}
+
+footer .info p {
+    font-size: 1rem;
+    color: #ddd;
+    margin-bottom: 15px;
+}
+
+footer .enlaces h3 {
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+}
+
+footer .enlace li {
+    list-style: none;
+    margin-bottom: 10px;
+}
+
+footer .enlace li a {
+    text-decoration: none;
+    color: white;
+    font-size: 1rem;
+}
+
+footer .enlace li a:hover {
+    color: #ff6347;
+}
+
+/* Estilo responsive */
+@media (max-width: 768px) {
+    .Menu {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .Menu .navbar ul {
+        flex-direction: column;
+    }
+
+    .Header-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .Servicios {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .Portafolios {
+        margin-top: 40px;
+    }
+
+    .Portafolio {
+        flex-direction: column;
+    }
+}
